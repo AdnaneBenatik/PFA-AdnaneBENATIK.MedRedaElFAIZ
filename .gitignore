@@ -1,0 +1,13 @@
+# Environnement Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Fichiers confidentiels
+.env
+
+# Configuration locale VS Code
+.vscode/
